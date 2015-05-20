@@ -10,6 +10,6 @@
 
 2. Install Mongodb
 
->    sudo apt-get mongodb-org
+>     sudo apt-get mongodb-org
 
 
